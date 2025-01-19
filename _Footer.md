@@ -4,4 +4,4 @@
 - [Contributing Guidelines](https://github.com/sakhileln/SkillSync/blob/main/CONTRIBUTING.md)
 
 © **2025 SkillSync**
-**Maintained with ❤️ by [Sakhile L. Ndlazi**](https://github.com/sakhileln).
+**Maintained with** ❤️ **by** [**Sakhile L. Ndlazi**](https://github.com/sakhileln).
